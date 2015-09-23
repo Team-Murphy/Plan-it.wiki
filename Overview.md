@@ -5,17 +5,17 @@ The problem that is being solved is how inconvenient it is to plan and organize 
 Our app, entitled Plan-it, is a mobile application that allows users to organize and manage events. A gathering of people can become simple just by incorporating all aspects of the event within one mobile application. Plan-It will allow event creators to invite friends to attend an event and plan the itinerary of the event including sub-events, shopping lists, tracking expenses, event time, event location, event chats and much more. The application will essentially have a hub or portal that will virtually connect all the event participants making communication and event updates integrated into one location.
 
 # Literature review
-Provide a literature review of existing solutions to the problem discussed in the previous section. Focus your discussion on the strengths and weaknesses of these existing solutions.
-
-
+Literature review listing a few similar existing applications with their strengths and weakness.
 
 ## Travefy
 Travefy is free web and mobile application that essentially allows the bulk of the proposed application as well as slightly more. It allows trip planning the splitting of expenses, group decision making with polling, Itinerary creation, searching for restaurants, hotels, and activities, as well as booking the hotels.
-Contact list integration with facebook and google to invite attendees
-Impressive collaboration features, with polling and idea sharing
-Clear, concise UI for web application
 
-### Cons
+### Strengths
+* Contact list integration with facebook and google to invite attendees
+* Impressive collaboration features, with polling and idea sharing
+* Clear, concise UI for web application
+
+### Weaknesses
 * Mobile Android application has loading issues
 * Currency used is limited to USD when budgeting
 * Mobile IOS Prone to crashing, may not be optimized for all firmware
