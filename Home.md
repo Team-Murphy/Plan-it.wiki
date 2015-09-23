@@ -1,3 +1,3 @@
 # Welcome to the Plan-it wiki!
 
-1. Overview
+1. [Overview](Overview)
