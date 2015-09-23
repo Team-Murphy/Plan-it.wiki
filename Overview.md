@@ -3,3 +3,49 @@
 The problem that is being solved is how inconvenient it is to plan and organize events/trips/parties with a large group of people. Whether you are attempting to plan an event with your friends, family, or co-workers, communicating the relevant information with everyone that is involved can become quite troublesome. Sending out invitations, creating shopping lists, budgeting expenses, adding location information, and relaying any updates are just some of the requirements to organizing an event; all of which can be extremely inconvenient when dealing with so many different people.
 
 Our app, entitled Plan-it, is a mobile application that allows users to organize and manage events. A gathering of people can become simple just by incorporating all aspects of the event within one mobile application. Plan-It will allow event creators to invite friends to attend an event and plan the itinerary of the event including sub-events, shopping lists, tracking expenses, event time, event location, event chats and much more. The application will essentially have a hub or portal that will virtually connect all the event participants making communication and event updates integrated into one location.
+
+Literature review
+Provide a literature review of existing solutions to the problem discussed in the previous section. Focus your discussion on the strengths and weaknesses of these existing solutions.
+
+
+Application
+Description
+Strengths
+Weaknesses
+Travefy
+Travefy is free web and mobile application that essentially allows the bulk of the proposed application as well as slightly more. It allows trip planning the splitting of expenses, group decision making with polling, Itinerary creation, searching for restaurants, hotels, and activities, as well as booking the hotels.
+Contact list integration with facebook and google to invite attendees
+Impressive collaboration features, with polling and idea sharing
+Clear, concise UI for web application
+
+Mobile Android application has loading issues
+Currency used is limited to USD when budgeting
+Mobile IOS Prone to crashing, may not be optimized for all firmware
+Overall mobile app has poor performance compared to WebApp
+
+
+Tripit
+Tripit is a trip organizer where you can consolidate all the information for your trip in one place. It allows you to automatically create Itineraries automatically with the confirmation emails you receive. Most features are available for free, a pro version is available for 4.09/month that gives real time flight tracking, and some travel benefits.
+Allows you to sync trip plans with google, apple and outlook calendars
+Directions and maps for each destination
+Incorporates flight tracking features with TripIt Pro to enhance travel
+
+
+Lacks a lot of the collaborative features of Travefy
+Lacks facebook and google Login integration
+50 dollars per year for features that might be essential for travellers
+
+
+TripCase
+TripCase is a travel companion app that is similar to TripIt, however it’s free. 
+Great for flight status, keeps track of flight and connections and gives free flight alerts on phone, tablet, and smartwatch
+Connected with Uber to request a ride to get to your next location
+
+
+No offline mode
+Lacks calendar integration
+Need IOS 7.0 and above
+
+
+
+Table 1: Comparison of existing solutions
