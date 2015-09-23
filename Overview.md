@@ -8,20 +8,18 @@ Our app, entitled Plan-it, is a mobile application that allows users to organize
 Provide a literature review of existing solutions to the problem discussed in the previous section. Focus your discussion on the strengths and weaknesses of these existing solutions.
 
 
-Application
-Description
-Strengths
-Weaknesses
-Travefy
+
+## Travefy
 Travefy is free web and mobile application that essentially allows the bulk of the proposed application as well as slightly more. It allows trip planning the splitting of expenses, group decision making with polling, Itinerary creation, searching for restaurants, hotels, and activities, as well as booking the hotels.
 Contact list integration with facebook and google to invite attendees
 Impressive collaboration features, with polling and idea sharing
 Clear, concise UI for web application
 
-Mobile Android application has loading issues
-Currency used is limited to USD when budgeting
-Mobile IOS Prone to crashing, may not be optimized for all firmware
-Overall mobile app has poor performance compared to WebApp
+### Cons
+* Mobile Android application has loading issues
+* Currency used is limited to USD when budgeting
+* Mobile IOS Prone to crashing, may not be optimized for all firmware
+* Overall mobile app has poor performance compared to WebApp
 
 
 Tripit
