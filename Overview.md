@@ -31,9 +31,9 @@ Travefy is free web and mobile application that essentially allows the bulk of t
 
 |Strengths|
 |---|
-- Contact list integration with facebook and google to invite attendees
-- Impressive collaboration features, with polling and idea sharing
-- Clear, concise UI for web application |
+Contact list integration with facebook and google to invite attendees
+Impressive collaboration features, with polling and idea sharing
+Clear, concise UI for web application |
 
 ##### Weaknesses
 * Mobile Android application has loading issues
