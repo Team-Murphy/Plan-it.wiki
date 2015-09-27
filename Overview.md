@@ -1,3 +1,5 @@
+* [Background](Overview#background)
+
 # Background
 
 The problem that is being solved is how inconvenient it is to plan and organize events/trips/parties with a large group of people. Whether you are attempting to plan an event with your friends, family, or co-workers, communicating the relevant information with everyone that is involved can become quite troublesome. Sending out invitations, creating shopping lists, budgeting expenses, adding location information, and relaying any updates are just some of the requirements to organizing an event; all of which can be extremely inconvenient when dealing with so many different people.
@@ -15,43 +17,39 @@ Travefy is free web and mobile application that essentially allows the bulk of t
 * Impressive collaboration features, with polling and idea sharing
 * Clear, concise UI for web application
 
-### Weaknesses
+#### Weaknesses
 * Mobile Android application has loading issues
 * Currency used is limited to USD when budgeting
 * Mobile IOS Prone to crashing, may not be optimized for all firmware
 * Overall mobile app has poor performance compared to WebApp
 
 
-|Strengths | Weaknesses|
-|:---------|:----------|
 
 ## Tripit
 Tripit is a trip organizer where you can consolidate all the information for your trip in one place. It allows you to automatically create Itineraries automatically with the confirmation emails you receive. Most features are available for free, a pro version is available for 4.09/month that gives real time flight tracking, and some travel benefits.
 
-### Strengths
-Allows you to sync trip plans with google, apple and outlook calendars
-Directions and maps for each destination
-Incorporates flight tracking features with TripIt Pro to enhance travel
+#### Strengths
+* Allows you to sync trip plans with google, apple and outlook calendars
+* Directions and maps for each destination
+* Incorporates flight tracking features with TripIt Pro to enhance travel
 
-### Weaknesses
-Lacks a lot of the collaborative features of Travefy
-Lacks facebook and google Login integration
-50 dollars per year for features that might be essential for travellers
+#### Weaknesses
+* Lacks a lot of the collaborative features of Travefy
+* Lacks facebook and google Login integration
+* 50 dollars per year for features that might be essential for travellers
 
 
 TripCase
-TripCase is a travel companion app that is similar to TripIt, however it’s free. 
-Great for flight status, keeps track of flight and connections and gives free flight alerts on phone, tablet, and smartwatch
-Connected with Uber to request a ride to get to your next location
+TripCase is a travel companion app that is similar to TripIt, however it’s free.
 
+#### Strengths
+* Great for flight status, keeps track of flight and connections and gives free flight alerts on phone, tablet, and smartwatch
+* Connected with Uber to request a ride to get to your next location
 
-No offline mode
-Lacks calendar integration
-Need IOS 7.0 and above
-
-
-
-Table 1: Comparison of existing solutions
+#### Weaknesses
+* No offline mode
+* Lacks calendar integration
+* Need IOS 7.0 and above
 
 #Proposed Solution
 
