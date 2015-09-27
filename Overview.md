@@ -29,13 +29,12 @@ Literature review listing a few similar existing applications with their strengt
 ## Travefy
 Travefy is free web and mobile application that essentially allows the bulk of the proposed application as well as slightly more. It allows trip planning the splitting of expenses, group decision making with polling, Itinerary creation, searching for restaurants, hotels, and activities, as well as booking the hotels.
 
-|Strengths|
-|---|
-|Contact list integration with facebook and google to invite attendees
-Impressive collaboration features, with polling and idea sharing
-Clear, concise UI for web application |
+    ##### Strengths
+* Contact list integration with facebook and google to invite attendees
+* Impressive collaboration features, with polling and idea sharing
+* Clear, concise UI for web application
 
-##### Weaknesses
+    ##### Weaknesses
 * Mobile Android application has loading issues
 * Currency used is limited to USD when budgeting
 * Mobile IOS Prone to crashing, may not be optimized for all firmware
@@ -69,6 +68,9 @@ TripCase is a travel companion app that is similar to TripIt, however it’s fre
 * Lacks calendar integration
 * Need IOS 7.0 and above
 
+
+***
+
 #Proposed Solution
 
 The proposed solution will allow to eliminate the inconvenience it is to plan and organize events/trips/parties with a large group of people. Plan-it will include 3 subsystems(Web API, Photos Server, Chat Server) all integrated with a encrypted mongodb database all deployed within the cloud with an Android app and SPA web client. The Web API will be implemented as a highly scalable RESTFul API allowing the seamless integration with the Android application and the web application using a basic authentication mechanism.
@@ -86,7 +88,4 @@ The proposed solution will allow to eliminate the inconvenience it is to plan an
 * User account is needed to participate
 * Reducing mobile battery life
 
-| Strengths                                                                                                                                            | Weaknesses |
-|------------------------------------------------------------------------------------------------------------------------------------------------------|------------|
-| Provides convenience Saves time Private information is safeguarded through only allowing invited friends to see posted events and backend encryption |            |
 
