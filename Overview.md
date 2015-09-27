@@ -2,12 +2,17 @@
 2.  [Literature Overview](Overview#literature-review)
  * [Travefy](Overview#travefy)
    * [Strengths](Overview#strengths)
+   * [Weaknesses](Overview#weaknesses)
+
 
 # Background
 
 The problem that is being solved is how inconvenient it is to plan and organize events/trips/parties with a large group of people. Whether you are attempting to plan an event with your friends, family, or co-workers, communicating the relevant information with everyone that is involved can become quite troublesome. Sending out invitations, creating shopping lists, budgeting expenses, adding location information, and relaying any updates are just some of the requirements to organizing an event; all of which can be extremely inconvenient when dealing with so many different people.
 
 Our app, entitled Plan-it, is a mobile application that allows users to organize and manage events. A gathering of people can become simple just by incorporating all aspects of the event within one mobile application. Plan-It will allow event creators to invite friends to attend an event and plan the itinerary of the event including sub-events, shopping lists, tracking expenses, event time, event location, event chats and much more. The application will essentially have a hub or portal that will virtually connect all the event participants making communication and event updates integrated into one location.
+
+***
+
 
 # Literature review
 Literature review listing a few similar existing applications with their strengths and weakness.
@@ -42,7 +47,7 @@ Tripit is a trip organizer where you can consolidate all the information for you
 * 50 dollars per year for features that might be essential for travellers
 
 
-TripCase
+## TripCase
 TripCase is a travel companion app that is similar to TripIt, however it’s free.
 
 #### Strengths
