@@ -11,7 +11,7 @@
      * [Weaknesses](Overview#weaknesses-2)
 3. [Proposed Solution](Overview#proposed-solution)
   * [Strengths](Overview#strengths-3)
-    * [Weaknesses](Overview#weaknesses-3)
+   * [Weaknesses](Overview#weaknesses-3)
 
 
 # Background
@@ -29,11 +29,11 @@ Literature review listing a few similar existing applications with their strengt
 ## Travefy
 Travefy is free web and mobile application that essentially allows the bulk of the proposed application as well as slightly more. It allows trip planning the splitting of expenses, group decision making with polling, Itinerary creation, searching for restaurants, hotels, and activities, as well as booking the hotels.
 
-|##### Strengths|
+|Strengths|
 |---|
-* Contact list integration with facebook and google to invite attendees
-* Impressive collaboration features, with polling and idea sharing
-* Clear, concise UI for web application |
+- Contact list integration with facebook and google to invite attendees
+- Impressive collaboration features, with polling and idea sharing
+- Clear, concise UI for web application |
 
 ##### Weaknesses
 * Mobile Android application has loading issues
