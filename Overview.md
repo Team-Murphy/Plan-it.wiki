@@ -3,12 +3,12 @@
  * [Travefy](Overview#travefy)
    * [Strengths](Overview#strengths)
     * [Weaknesses](Overview#weaknesses)
-* [Tripit](Overview#tripit)
-   * [Strengths](Overview#strengths-1)
-    * [Weaknesses](Overview#weaknesses-1)
-* [TripCase](Overview#tripcase)
-   * [Strengths](Overview#strengths-2)
-    * [Weaknesses](Overview#weaknesses-2)
+ * [Tripit](Overview#tripit)
+    * [Strengths](Overview#strengths-1)
+     * [Weaknesses](Overview#weaknesses-1)
+ * [TripCase](Overview#tripcase)
+    * [Strengths](Overview#strengths-2)
+     * [Weaknesses](Overview#weaknesses-2)
 3. [Proposed Solution](Overview#proposed-solution)
   * [Strengths](Overview#strengths-3)
     * [Weaknesses](Overview#weaknesses-3)
@@ -33,7 +33,7 @@ Travefy is free web and mobile application that essentially allows the bulk of t
 |---|
 * Contact list integration with facebook and google to invite attendees
 * Impressive collaboration features, with polling and idea sharing
-* Clear, concise UI for web application
+* Clear, concise UI for web application |
 
 ##### Weaknesses
 * Mobile Android application has loading issues
