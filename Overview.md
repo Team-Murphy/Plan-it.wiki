@@ -22,6 +22,9 @@ Travefy is free web and mobile application that essentially allows the bulk of t
 * Overall mobile app has poor performance compared to WebApp
 
 
+|Strengths | Weaknesses|
+|:---------|:----------|
+
 ## Tripit
 Tripit is a trip organizer where you can consolidate all the information for your trip in one place. It allows you to automatically create Itineraries automatically with the confirmation emails you receive. Most features are available for free, a pro version is available for 4.09/month that gives real time flight tracking, and some travel benefits.
 
