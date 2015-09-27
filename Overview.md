@@ -52,3 +52,15 @@ Need IOS 7.0 and above
 
 
 Table 1: Comparison of existing solutions
+
+#Proposed Solution
+
+The proposed solution will allow to eliminate the inconvenience it is to plan and organize events/trips/parties with a large group of people. Plan-it will include 3 subsystems(Web API, Photos Server, Chat Server) all integrated with a encrypted mongodb database all deployed within the cloud with an Android app and SPA web client. The Web API will be implemented as a highly scalable RESTFul API allowing the seamless integration with the Android application and the web application using a basic authentication mechanism.
+
+
+|Strengths | Weaknesses|
+|:---------|:----------|
+Provides convenience |
+Saves time |
+Private information is safeguarded through only allowing invited friends to see posted events and backend encryption |
+
