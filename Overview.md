@@ -60,7 +60,8 @@ The proposed solution will allow to eliminate the inconvenience it is to plan an
 
 |Strengths | Weaknesses|
 |:---------|:----------|
-| *Provides convenience |
-Saves time |
-Private information is safeguarded through only allowing invited friends to see posted events and backend encryption |
+| 
+* Provides convenience 
+* Saves time 
+* Private information is safeguarded through only allowing invited friends to see posted events and backend encryption |
 
