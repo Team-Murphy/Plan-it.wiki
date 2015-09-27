@@ -1,7 +1,7 @@
 1.  [Background](Overview#background)
 2.  [Literature Overview](Overview#literature-review)
-  * [Travefy](Overview#travefy)
-    * [Strengths](Overview#strengths)
+ * [Travefy](Overview#travefy)
+  * [Strengths](Overview#strengths)
 
 # Background
 
