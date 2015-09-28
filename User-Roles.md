@@ -1,3 +1,9 @@
+1. [User Roles](User-Roles#user-roles)
+2. [Description of User roles and Personas](User-Roles#description-of-user-roles-and-personas)
+ * [User Role Description](User-Roles#user-roles-1)
+ * [Personas](User-Roles#personas)
+
+
 # User Roles
 
 * Event administrator - a user who creates the event, and has full rights to manage/edit the event
@@ -24,4 +30,3 @@ Patrick Lee is a third-year business student, and a student organization preside
 
 ### Regular User
 Esteban Julio Ricardo Montoya Dela Rosa Ramirez is a Software Engineering student at Centennial College who likes to get together with his friends. Normally, when Esteban is invited to an event such a cottage trip, he would normally have to keep asking the event host for updates via text message or email and would sometimes result in miscommunication. A full description of the event would not be communicated properly as there is more than one source for the event details. Esteban and the participants of the group find this kind of situation troublesome. As a software student, Esteban is proficient with computer technology. He has used, tested, and developed numerous applications which makes him an ideal test candidate for the application.
-
