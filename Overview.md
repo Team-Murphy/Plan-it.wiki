@@ -12,6 +12,7 @@
 3. [Proposed Solution](Overview#proposed-solution)
   * [Strengths](Overview#strengths-3)
    * [Weaknesses](Overview#weaknesses-3)
+4. [System Architecture](Overview#system-architecture)
 
 
 # Background
@@ -88,4 +89,7 @@ The proposed solution will allow to eliminate the inconvenience it is to plan an
 * User account is needed to participate
 * Reducing mobile battery life
 
+***
 
+#System Architecture
+![](https://github.com/Team-Murphy/Plan-it/blob/docs/system-diagram.png)
